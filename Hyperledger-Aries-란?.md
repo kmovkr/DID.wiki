@@ -1,0 +1,9 @@
+# 하이퍼레저 에리스란?
+## 개요
+ - indy-sdk 같은 소프트웨어로 Agents간(identity 교환을 하는주체들, ex 핸드폰, verifier의 서버, issuer의 서버 등)의 통신을 지원하는 라이브버리.
+ - 2018년까지는 indy프로젝트 위에 인디 에이전트들간의 통신만 지원하는것을 만드려 했지만 Indy Agents Working Group이라는것이 생기면서 standard protocol을 만들었다. 2019년 미국 유타주에서 Connect-a-thon이 열릴 때 이러한 프로토콜에 대한 의논을 하였고 결국 Aries프로젝트로 진행되게 되었다.
+ - 즉 Aries는 인디 뿐만이 아니라 다른 Agents간의 통신까지 지원하는 Agent building 툴킷이다.
+ - Aries는 기본적으로 verifiable (digital) cfredentials을 만들고 전송하고 저장하는 내용을 담고있다.
+ - 코어부분에는 agents간의 통신을 보안된 메시지앱처럼 정보교환을 하는 코드들이 담겨있다.
+ - 즉 이렇게 표준화된 메시지 채널을 사용하기때문에 VC(verifiable credential)가 다른 렛저에 있더라도 교환 될 수 있다.
+ - Ursa가 완벽히 분리된것과는 다르게 Aries는 Indy에서 부분부분 동일작동을 하는 코드가 남아있기도하고 분리되기도한다. 예를들어 저장같은경우는 Aries로 완벽히 이동하고 ledger interaction은 Indy에 남았지만 ,  둘다 있거나 어중간한경우도 꽤 있다. Aries agents는 애초에 indy agent를 기반으로 시작했고, 이제는 새로운 목표를 향해 진화하는중이다.
