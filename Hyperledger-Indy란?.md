@@ -47,6 +47,13 @@ Indy-sdk가 Aries로 분기된다고 하여도 ledger interface는 indy-sdk에 �
 인디 VC handling은 indy-sdk에 현재는 속해있다. 이 코드는 credential들을 발급하는것을 생성하고, verifier들에게 제시하는것을 생성하며, 이렇게 생성된 제시(제안)을 verify하는데 사용된다. 필요에 따라 이 코드는 만약 레저데이터가 이러한 과정에 필요하다면(생성,제시,확인) 레저 데이터를 받는 인터페이스를 사용 할 수 있다.   
 아무튼 그런데말입니다. 이 기능이 Aries로 이동됩니다. 
 
+### Wrappers
+위에도 언급하였듯이 대부분의 indy-sdk는 Rust로 짜져있어 C-callable하다. 랩퍼는 특정언어에 붙어 보다 쉽게 Rust함수들을 사용할 수 있게 해주는것이다. 
+아무튼 Aries로 이동되는 indy-sdk wrapper들도 aries로 이동.
+
+### Tests
+indy-sdk는 저장소 업데이트가 있으면 자동으로 테스트를 해주는데 장점은 테스트가 일단 작동하는 코드라 처음본사람한테 인디가 어떻게 돌아가는지 보여주기 쉽다.
+그러니까 테스트케이스 공부해라
 
 ## Indy-node
 ** the blockchain/DLT component of Indy**
