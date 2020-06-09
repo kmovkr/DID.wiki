@@ -18,7 +18,7 @@
  - 혹은 Wrapper가 있어서 조금더 쉽게 사용가능 ex) python, java, c#(.NET)
  - Aries로 분기가 되고있어 어떤 피쳐들은 Indy-sdk에 남은거고 어떤건 Aries로 , 어떤건 둘다 존재할것임.
 
-### Indy Ledger Client
+### Indy Ledger Client ( stay in Indy)
 인디 sdk의 중심에는 네트워크와 통신하는게 있는데 어떤 통신이든 4개의 프로세스를 거친다.
 1. 앱이 보낼 데이터를 메시지로 준비 
 2. 만약 보낼 메시지를 써야하는 작업이라면, 앱은 암호학적 함수를 이용하여 메시지에 목적에 맞는 사인을 한다. 이것은 레저에 쓸 권한에 대한 파악을 위한 것이며, 만약 쓸 권한이 없다면 다른 누군가가 대신 싸인을 해줄수 있는 권한이 있는 사람이 endorser고, 이 endorser가 대신 사인하게 한다.
@@ -32,7 +32,7 @@
 
 Indy-sdk가 Aries로 분기된다고 하여도 ledger interface는 indy-sdk에 남아있을것이다. Verifiable Data Registry(W3C 용어) 인터페이스는 Aries에서 만들어지는데 이것이 Indy Sdk Interface를 호출할것임. 이 VDR interface는 다른 블록체인과도 연결 될 수 있도록 할것임(표준을 추구하는듯)
 
-### Indy Storage
+### Indy Storage ( move to Aries )
 인디sdk는 안전한 저장공간에 대한 내용을 포함한다. 보통 신원에 대한정보 - DIDs, private keys, VC, 등등 말이다. 불행히도 초기단계에는 wallet이란 이름으로 사용되었다. 따라서 digital_wallet이라는 상위개념하에 wallet이라는 개념으로 존재한다. Aries에서는 이부분이 Key Management Service(KMS)로 이름이 바뀌어 붙여졌다.
 인디 스토리지는 pluggable API 로 구성되어 SQLite를 기본으로 쓰지만 British Columnbia(canada province 정부)에서는 postgreSQL로 만들었다.
 
@@ -41,6 +41,12 @@ Indy-sdk가 Aries로 분기된다고 하여도 ledger interface는 indy-sdk에 �
  - 비밀아닌거 - 나머지가 있다.
 
 기본적으로 비밀들을 다룰때는 스토리지 내부에서 코드가 돌아가게 되어있고 비밀키들은 절대로 밖으로 나가지 않는다.
+
+### Verifiable Credential Handling ( move to Aries)
+
+인디 VC handling은 indy-sdk에 현재는 속해있다. 이 코드는 credential들을 발급하는것을 생성하고, verifier들에게 제시하는것을 생성하며, 이렇게 생성된 제시(제안)을 verify하는데 사용된다. 필요에 따라 이 코드는 만약 레저데이터가 이러한 과정에 필요하다면(생성,제시,확인) 레저 데이터를 받는 인터페이스를 사용 할 수 있다.   
+아무튼 그런데말입니다. 이 기능이 Aries로 이동됩니다. 
+
 
 ## Indy-node
 ** the blockchain/DLT component of Indy**
