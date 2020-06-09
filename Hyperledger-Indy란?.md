@@ -30,7 +30,7 @@
 
 재미있는점은 ledger에는 검색기능이 없다는것이다. 애초에 에이전트는 트랜잭션에 대해 알게 구성되어있기때문에 굳이 query기능이 필요없다. 물론 퍼블릭 렛저기 때문에 누구나 읽을 순 있다. 그래서 검색대신 순차로 읽어서 검색하면된다. [IndyScan](https://indyscan.io/home/sovmain) 등 이 이러한 검색을? 지원한다.
 
-
+Indy-sdk가 Aries로 분기된다고 하여도 ledger interface는 indy-sdk에 남아있을것이다. Verifiable Data Registry(W3C 용어) 인터페이스는 Aries에서 만들어지는데 이것이 Indy Sdk Interface를 호출할것임. 이 VDR interface는 다른 블록체인과도 연결 될 수 있도록 할것임(표준을 추구하는듯)
 
 ## Indy-node
 ** the blockchain/DLT component of Indy**
