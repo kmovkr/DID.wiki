@@ -32,5 +32,15 @@
 
 Indy-sdk가 Aries로 분기된다고 하여도 ledger interface는 indy-sdk에 남아있을것이다. Verifiable Data Registry(W3C 용어) 인터페이스는 Aries에서 만들어지는데 이것이 Indy Sdk Interface를 호출할것임. 이 VDR interface는 다른 블록체인과도 연결 될 수 있도록 할것임(표준을 추구하는듯)
 
+### Indy Storage
+인디sdk는 안전한 저장공간에 대한 내용을 포함한다. 보통 신원에 대한정보 - DIDs, private keys, VC, 등등 말이다. 불행히도 초기단계에는 wallet이란 이름으로 사용되었다. 따라서 digital_wallet이라는 상위개념하에 wallet이라는 개념으로 존재한다. Aries에서는 이부분이 Key Management Service(KMS)로 이름이 바뀌어 붙여졌다.
+인디 스토리지는 pluggable API 로 구성되어 SQLite를 기본으로 쓰지만 British Columnbia(canada province 정부)에서는 postgreSQL로 만들었다.
+
+인디 스토리지 내부에는 
+ - 비밀들 - ledger entries와 VC가 있고
+ - 비밀아닌거 - 나머지가 있다.
+
+기본적으로 비밀들을 다룰때는 스토리지 내부에서 코드가 돌아가게 되어있고 비밀키들은 절대로 밖으로 나가지 않는다.
+
 ## Indy-node
 ** the blockchain/DLT component of Indy**
