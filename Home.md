@@ -1,5 +1,6 @@
 # Hyperledger Indy & Aries for DID
 ## Introduction
+ - [용어정리](https://github.com/kmovkr/DID/wiki/%EC%9A%A9%EC%96%B4%EC%A0%95%EB%A6%AC)
 
 ## ToIP
 
