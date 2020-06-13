@@ -29,4 +29,20 @@
 
 만약 Steward수가 너무많으면 어떻게하는가? 그렇다면 Validator Node와 Viewer(reader)노드로 나누면된다. 
 
+### Sovrin 재단
+global 비영리 재단으로 Indy를 만들었으며 실제로 코드를 노드에 돌리고있다. Sovrin재단의 목적을 이해하기 위해선 DNS시스템이라 생각하면 쉽다.
+Sovrin 은 BLT로 구성되는데 샌드위치말고.. 비지니스 법률 기술 파트로 구성되어있다.
+비지니스는 sovrin governance framekwork, 법률은 legl aggrements signed by sovrin network participants, 기술은 underlying software of sovrin network(indy)
+
+법률과 기술은 신뢰 할 수 있는 네트워크를 구성하려면 당연하다. 그런데 비지니즈에서 governance는 무엇인가?
+
+### Sovrin 거버넌스 프레임워크
+Governance Framework(GF or trust frameworks) 는 디지털 신원사회에서는 꽤 흔하다. 보통 실행 규칙 , 운영정책 등으로 표현된며 어떻게 여러 부문의 시스템들이 공통적인 transaction의 방식으로 다른 부문의 시스템과 연결하는지 정의 되어 있으며 이것을 어떻게 지속적이고 예측가능한 방법으로 실행하는지에 대한 내용이다.
+예를들어 신용카드 네트워크가있다. 
+
+거버넌스 프레임워크는 조직이 비지니스 그리고/또는 기술적 과정이 다른  조직에 의하여 수행되기를 기대하는 것이다. 많은 사례에서 볼 수 있듯이 trust framework는 일단 작동한다는점과 그리고 확장 할 수 있다는점이다. 크레딧카드 시스템, 전자 지불시스템 등...
+
+
+
+
 
