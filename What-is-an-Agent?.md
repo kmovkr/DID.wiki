@@ -29,3 +29,8 @@ IoT 장치의 경우도 device의 센서로부터 credential을 발급하게 할
 
 ### Routing Agent
 중간자 역할을 하는데 예를들어 Issue를 발급하는 주체가 Offer를 할 수 없는 경우에  Offer를 대신 해준다던가 하는Agent이다. 이후 자세하게 공부하겠지만 Sender가 message를 보낼때 envelop에 넣어서 Routing Agent는 볼 수 없게된다. 이것은 암호화랑 관련이 되어있다.
+
+
+### Edge Agents and Cloud Agents
+굳이 알 필요 없음 사라진 개념.
+
