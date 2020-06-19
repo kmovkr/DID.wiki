@@ -22,3 +22,20 @@ KMS 구현체는 pluggable하다(새로운 구현체가 독립적으로 생성�
 
 메시지를 보내고 받는걸 넘어서, 에이전트 인터페이시는 에이전트와 다른 에이전트간의 관계 및 다른 에이전트와 나눈 대화를 관리한다. 앞으로 배울 내용이지만 에이전트간의 많은 대화는 메시지의 순차적인것을 요구하고, 에이전트 인터페이스는 이러한 순차적 상태를 추적한다.
 
+### 렛저 인터페이스
+
+렛저 인터페이스는 우리가 인디에 대한 챕터에서 말하였던 모든 작업들을 가능케 한다. 예를들면 DID를 읽고 쓰고 그리고 렛저에 다른 트랜잭션을 쓰거나 아니면 가져오거나. Aries가 Indy와 다른것은 렛저에 대한 인터페이스가 pluggable하다는 것이다. 에이전트가 다양한 렛저와 VC 환경에 대하여 상호작용 할 수 있게말이다. 다시말하자면 지금은 인디만 Aries에 연결될 수 있는 인터페이스를 가지고있지만 충분히 다른 블록체인에 연결 될 수 있게 구성하고있다.
+
+기본적으로 Aries ledger interface의 경우 크게 3가지로 분류 할 수 있는데
+ 1. DID resolver
+ 2. Writing mechanism
+ 3. Verifiable credential handler
+
+### DID Resolver
+ 가장 이해하기 쉬운 부분으로 DID를 읽어오는 부분이다. 거의 아키텍쳐적으로 모든 DID방법에 사용되는건데 일단 DID가 주어지면 DID에서 DIDDoc을 꺼낸다. 이상적으로는 어떠한 DID도 Aries내부의 코드에 pluggable한 resolver를 심음으로써 resolve될 수 있다. 일단은 Aries에는 Sovrin 네트워크에 대하여 DID를(public, private and pairwise) 읽는 기능만을 제공한다(이제는 아마 캐나다 브리티시 콜럼비아쪽도 지원). 일단 현재 바라볼수 있는 미래의 모습은 다음과 같다. 많은 DID를 지원하려고하고 이런게 pluggable하다지만 각자 개발해서 포함하는건 좀 별로이니 universal DID resolver를 만들자. 만약 DID가 local code(즉 뭐 sovrin방법이라던가) 에 의하여 해석이 안된다면 universal resolver로 보내서 resolve하게 하는것. 
+
+### Writing Mechanism
+두번째 파트는 렛저에 데이터를 쓰는 메커니즘이다. 이 기능은 무조건 Aries에이전트가  트랜잭션과 관련된 private키에 대한 확실한 권한을 가지게 구현되어야 한다. 추가로 다른 렛저에 대한 지원은 다른 쓰는 방법들을 필요로 할것이고 이는 코드와 인터페이스가 각 렛저 종류별로 달라지게 만드는 결과를 나을 것이다. 그래서 resolver파트와 마찬가지로 Aries 의 구현방식은 딱 한가지 즉 DID를 쓰는 방법에 대해서만 고려할 것이다.
+
+### Verifiable Credential handler
+세번째 파트는 VC를 핸들링 하는것이다. 이경우 인터페이스는 사실 거의 모든 구현체에 비슷하다고 볼 수 있다. 신원을 발급하고 그 신원을 제시(present)하는 과정은 거의 비슷하다. 다만 그 스텝들의 세세한 액션들은 VC종류마다 다를것이다. 왜냐하면 ZKP를 통하여 proof를 확인하는 과정은 credential based proof를 제시하는 것과는 다르다.
