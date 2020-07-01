@@ -35,5 +35,9 @@ DIDComm envelop protocol로 우리는 내용을 신경쓰지 않아도 되며, D
 
 ### The Connection Established
 
-초대받은사람이 연결 메시지를 받으면 초대한 사람의 agent의 
+초대받은사람이 연결 메시지를 받으면 초대한 사람의 agent의 DID와 DIDDoc을 연결 기록(connection record)에 저장한다. 그리고 연결이 성사된다.
+이 두 에이전트는 보안상 안전하며 프라이빗한 End to End 암호화된 메시지 채널을 통하여 연결된다. 물론 이것이 큰 부분을 차지하지만 아직 각 에이전트들은 상대방해대해서 DID정도밖에 모르는 상황이다. 그래서 이 과정 뒤에 proof들이 교환된다.
+
+
+
 
