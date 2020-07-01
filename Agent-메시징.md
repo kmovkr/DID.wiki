@@ -68,5 +68,7 @@ propose메시지의 경우는 선택적인것인데 2가지 목적에서 사용 
 
 
 
+## Envelop 프로토콜 실습
 
+https://github.com/cloudcompass/ToIPLabs/blob/master/docs/LFS172x/aries-messages-lab.md
 
