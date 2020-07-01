@@ -54,3 +54,5 @@ DIDComm envelop protocol로 우리는 내용을 신경쓰지 않아도 되며, D
  - 4개의 메시지 종류 (propose, offer, request,issue)
  - 4개의 상태(proposed, offered requested, issued)
 
+
+
