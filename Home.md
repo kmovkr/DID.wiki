@@ -17,6 +17,8 @@
 ## Agent가 가장 중요!!
 
  - [개요 및 학습목표](https://github.com/kmovkr/DID/wiki/All-About-Agents---Introduction)
+ - [Agent의 구성요소](https://github.com/kmovkr/DID/wiki/Components-of-Agents)
+ - [Agent의 메시징](https://github.com/kmovkr/DID/wiki/Agent-%EB%A9%94%EC%8B%9C%EC%A7%95)
 
 
 
