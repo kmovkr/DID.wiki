@@ -45,3 +45,12 @@ DIDComm envelop protocol로 우리는 내용을 신경쓰지 않아도 되며, D
  - 메지시는 비동기적으로 전송되며, 그렇기 떄문에 메시지를 보내고 보낸사람은 response를 기다릴 필요가 없다. response는 새로운 메시지로 돌아온다. 그렇기때문에 http protocol과 다르다. (http 는 request-reponse쌍의 synchronous protocol)
 
 이러한 DID exchange라고 불리는 프로토콜이 Aries Request for Change repository(RFC)에 문서화 되어있다. 왜냐하면 이러한 프로토콜의 기초덕분에 복잡한 Aries protocol을 만들 때 디테일들이 생략될 수 있다.
+
+### 신원 발급 프로토콜 (Issue Credential Protocol)
+
+개념을 보다 구체화하기 위하여 이슈 발급과정을 볼것이다. 디테일들은 뒤로하고 일단 기본적인 개요만 보자면
+이 프로토콜에서는
+ - 2개의 참여자가있다 - Issuer, Holder
+ - 4개의 메시지 종류 (propose, offer, request,issue)
+ - 4개의 상태(proposed, offered requested, issued)
+
