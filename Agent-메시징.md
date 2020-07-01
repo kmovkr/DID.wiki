@@ -54,5 +54,14 @@ DIDComm envelop protocol로 우리는 내용을 신경쓰지 않아도 되며, D
  - 4개의 메시지 종류 (propose, offer, request,issue)
  - 4개의 상태(proposed, offered requested, issued)
 
+처음엔 먼저 두개의 에이전트가 서로 연결을 맺는다 그리고 Indy 신원을 발급하기 위해서는 최소 3개의 스텝 프로토콜이 필요하다.
+
+ -  issuer는 holder에게 offer메시지를 보낸다.
+ - Holder는 response로 Issuer에게 Request 메시지를 보낸다.
+ - Issuer는 holder에게 VC를 포함한 Issue메시지를 보낸다.
+
+
+
+
 
 
