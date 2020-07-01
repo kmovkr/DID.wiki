@@ -72,3 +72,8 @@ propose메시지의 경우는 선택적인것인데 2가지 목적에서 사용 
 
 https://github.com/cloudcompass/ToIPLabs/blob/master/docs/LFS172x/aries-messages-lab.md
 
+
+## 그외 프로토콜들
+
+The [Hyperledger Aries RFCS codes repository](https://github.com/hyperledger/aries-rfcs) 는 DIDComm Protocol이 어떻게 이루어져야 하는지에 대한 세부사항을 적는곳인데 점점 크고있다. 이 레포지토리는 Aries를 처음 접하는 사람한테 좀 과할 수 있긴하다. 많은 프로토콜들이 제안되고 실제로 보여지고 받아들여지고 사용되며 그리고 폐기되기도 한다.
+만약 당신이 protocol들에 대해 공부하고있다면 Aries에 어떤 protocol이 들어갔는지 보면 좋을것이다. 예를들어 [Aries 의 RFCs 지원 in Aries-cloudagent-python](https://github.com/hyperledger/aries-cloudagent-python/blob/master/SupportedRFCs.md) 같은 것.
