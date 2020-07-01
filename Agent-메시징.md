@@ -60,6 +60,9 @@ DIDComm envelop protocol로 우리는 내용을 신경쓰지 않아도 되며, D
  - Holder는 response로 Issuer에게 Request 메시지를 보낸다.
  - Issuer는 holder에게 VC를 포함한 Issue메시지를 보낸다.
 
+먼저 우리는 프로토콜이 다른(Indy말고 나머지들) VC도 지원하기를 바라기 떄문에 이 순서가 무조건적인것은 아니다. 어떤 VC의 구현체는 offer가 없을수도 있다. 따라서 Request와 Issue로만 끝날 수도 있다. 
+
+propose메시지의 경우는 선택적인것인데 2가지 목적에서 사용 될 수 있다. 첫번째로 홀더는 propose메시지를 프로토콜을 시작하기 위한 메시지로사용할수있다. 단순히 offer를 기다리기보단 말이다. 게다가 propose메시지는 협상을 시작하기 위한 메시지로 사용 될 수도 있다. 만약 Issuer가 특정 타입의 신원에 대한 offer를 준다면, 홀더는 response를 Request로 하기보다는 다시 propose로 내가 원하는 credential은 이거야 라고 말 할 수 있다.
 
 
 
