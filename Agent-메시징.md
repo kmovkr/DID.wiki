@@ -38,6 +38,10 @@ DIDComm envelop protocol로 우리는 내용을 신경쓰지 않아도 되며, D
 초대받은사람이 연결 메시지를 받으면 초대한 사람의 agent의 DID와 DIDDoc을 연결 기록(connection record)에 저장한다. 그리고 연결이 성사된다.
 이 두 에이전트는 보안상 안전하며 프라이빗한 End to End 암호화된 메시지 채널을 통하여 연결된다. 물론 이것이 큰 부분을 차지하지만 아직 각 에이전트들은 상대방해대해서 DID정도밖에 모르는 상황이다. 그래서 이 과정 뒤에 proof들이 교환된다.
 
+물론 디테일을 꽤 생략했지만 이는 연결이 맺어지는 방법과 content protocol이 작동하는 방식을 보여준다.
+ - 다른 역할을 가진 집단 ex) 초대한사람, 초대받는사람 등
+ - 연속적인 메시지 타입들의 종류 ex) invitation, request, response
+ - 메시지 타입에 있어야하는 데이터들 ex) DID, DIDDoc, ID
+ - 메지시는 비동기적으로 전송되며, 그렇기 떄문에 메시지를 보내고 보낸사람은 response를 기다릴 필요가 없다. response는 새로운 메시지로 돌아온다. 그렇기때문에 http protocol과 다르다. (http 는 request-reponse쌍의 synchronous protocol)
 
-
-
+이러한 DID exchange라고 불리는 프로토콜이 Aries Request for Change repository(RFC)에 문서화 되어있다. 왜냐하면 이러한 프로토콜의 기초덕분에 복잡한 Aries protocol을 만들 때 디테일들이 생략될 수 있다.
