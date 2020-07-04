@@ -21,3 +21,5 @@ Agent framework는 당신의 어플리케이션을 콘트롤러를 통해 만들
 만약 모바일에이전트를 만든다면 Aries framework 인 .NET and Xamarin이 가장 최선이다. python은 모바일에서 지원이 안되기 때문에 cloud agent model은 사용이어렵다.
 
 -> Aries Developer 코스에서 더  깊이다룬다.
+
+
