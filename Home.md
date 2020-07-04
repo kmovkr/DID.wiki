@@ -22,5 +22,5 @@
  - [Agent 만들기](https://github.com/kmovkr/DID/wiki/Aries-%EC%96%B4%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EB%A7%8C%EB%93%A4%EA%B8%B0)
 
 ## 디바이스를 잃어버린다면?
-[무엇이 잘못 될 수 있는가?](https://github.com/kmovkr/DID/wiki/%EB%AC%B4%EC%97%87%EC%9D%B4-%EC%9E%98%EB%AA%BB-%EB%90%A0-%EC%88%98-%EC%9E%88%EB%8A%94%EA%B0%80%3F)
-[디바이스를 잃어버리면?](https://github.com/kmovkr/DID/wiki/%EB%94%94%EB%B0%94%EC%9D%B4%EC%8A%A4%EB%A5%BC-%EC%9E%83%EC%96%B4%EB%B2%84%EB%A6%AC%EB%A9%B4%3F)
+ - [무엇이 잘못 될 수 있는가?](https://github.com/kmovkr/DID/wiki/%EB%AC%B4%EC%97%87%EC%9D%B4-%EC%9E%98%EB%AA%BB-%EB%90%A0-%EC%88%98-%EC%9E%88%EB%8A%94%EA%B0%80%3F)
+ - [디바이스를 잃어버리면?](https://github.com/kmovkr/DID/wiki/%EB%94%94%EB%B0%94%EC%9D%B4%EC%8A%A4%EB%A5%BC-%EC%9E%83%EC%96%B4%EB%B2%84%EB%A6%AC%EB%A9%B4%3F)
